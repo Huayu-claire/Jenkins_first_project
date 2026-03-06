@@ -1,0 +1,9 @@
+# 多环境配置：用公开测试接口替代真实跨境支付接口，无需搭建后端
+test:
+  base_url: "https://jsonplaceholder.typicode.com"
+  api_key: "test_cross_pay_123456"
+  secret: "test_secret_7890"  # 模拟签名密钥
+dev:
+  base_url: "https://jsonplaceholder.typicode.com"
+  api_key: "dev_cross_pay_123456"
+  secret: "dev_secret_7890"
